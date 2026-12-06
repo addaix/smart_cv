@@ -1,7 +1,14 @@
 "Streamlit interface for the CV processing"
 
 # streamlit interface
-import streamlit as st
+try:
+    import streamlit as st
+except ImportError as error:  # an optional dependency: say what to do, on use
+    raise ImportError(
+        "smart_cv.st_interface is a Streamlit app and needs streamlit "
+        "(install the `app` extra, or streamlit itself), then run it with: "
+        "streamlit run smart_cv/st_interface.py"
+    ) from error
 from smart_cv import cv_content, fill_template, mall, dag_pipeline
 from raglab_bak.retrieval.lib_alexis import extension_based_decoding
 from meshed import DAG
