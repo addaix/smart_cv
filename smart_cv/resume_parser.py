@@ -9,7 +9,7 @@ from functools import partial
 from dataclasses import dataclass
 from meshed import provides
 from smart_cv.VectorDB import ChunkDB
-from raglab.retrieval.lib_alexis import num_tokens
+from raglab_bak.retrieval.lib_alexis import num_tokens
 
 DEBUG = False
 

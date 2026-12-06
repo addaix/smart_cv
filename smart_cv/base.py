@@ -1,7 +1,7 @@
 """Base objects for the smart_cv package."""
 
 from dol import Files, add_ipython_key_completions, wrap_kvs
-from raglab.retrieval.lib_alexis import (
+from raglab_bak.retrieval.lib_alexis import (
     extension_based_wrap,
     get_config as config_getter_factory,
 )
