@@ -3,7 +3,7 @@
 # streamlit interface
 import streamlit as st
 from smart_cv import cv_content, fill_template, mall, dag_pipeline
-from raglab.retrieval.lib_alexis import extension_based_decoding
+from raglab_bak.retrieval.lib_alexis import extension_based_decoding
 from meshed import DAG
 from smart_cv.base import mall
 
